@@ -7,5 +7,6 @@
   "companion-lab/companion-plugin-tts": "0.7.3",
   "companion-lab/companion-plugin-alarms": "0.7.3",
   "companion-lab/companion-plugin-calendar": "0.7.3",
-  "companion-lab/companion-plugin-mcp": "0.7.3"
+  "companion-lab/companion-plugin-mcp": "0.7.3",
+  "companion-lab/companion-plugin-todos": "0.1.0"
 }
