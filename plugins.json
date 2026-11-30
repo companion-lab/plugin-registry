@@ -119,6 +119,21 @@
       ],
       "frontend": true,
       "backend": true
+    },
+    {
+      "id": "todos",
+      "repo": "companion-lab/companion-plugin-todos",
+      "name": "Todos",
+      "description": "A shared todo list backed by SQLite: a settings tab, plus todo tools the avatar can call to list, add, complete, and delete items.",
+      "icon": "fa-list-check",
+      "color": "blue",
+      "permissions": [
+        "storage",
+        "events",
+        "tools"
+      ],
+      "frontend": true,
+      "backend": true
     }
   ]
 }

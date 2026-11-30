@@ -2,7 +2,7 @@
 
 # Companion plugin registry
 
-8 plugins · source of truth: [`plugins.json`](plugins.json) (schema: [`schema.json`](schema.json)) · versions resolve automatically from each repo's GitHub releases · to add yours, see [CONTRIBUTING.md](CONTRIBUTING.md).
+9 plugins · source of truth: [`plugins.json`](plugins.json) (schema: [`schema.json`](schema.json)) · versions resolve automatically from each repo's GitHub releases · to add yours, see [CONTRIBUTING.md](CONTRIBUTING.md).
 
 Registered plugins are listed on the [Companion plugins page](https://companion-lab.github.io/plugins) automatically after a PR merges to `main`.
 
@@ -18,6 +18,7 @@ Registered plugins are listed on the [Companion plugins page](https://companion-
 | [Alarms](https://github.com/companion-lab/companion-plugin-alarms) | v0.7.3 | `storage` `events` `tools` | frontend + rust backend | companion-lab/companion-plugin-alarms |
 | [Calendar](https://github.com/companion-lab/companion-plugin-calendar) | v0.7.3 | `storage` `events` `tools` | frontend + rust backend | companion-lab/companion-plugin-calendar |
 | [MCP Tools](https://github.com/companion-lab/companion-plugin-mcp) | v0.7.3 | `storage` `events` `tools` | frontend + rust backend | companion-lab/companion-plugin-mcp |
+| [Todos](https://github.com/companion-lab/companion-plugin-todos) | v0.1.0 | `storage` `events` `tools` | frontend + rust backend | companion-lab/companion-plugin-todos |
 
 ## Details
 
@@ -92,3 +93,12 @@ Model Context Protocol client: connect MCP servers and expose their tools to the
 - Permissions: `storage` `events` `tools`
 - Entry points: frontend + rust backend
 - Releases: [companion-lab/companion-plugin-mcp/releases](https://github.com/companion-lab/companion-plugin-mcp/releases) — installable zips `mcp-<version>[-<platform>].zip`
+
+### Todos — `todos` v0.1.0
+
+A shared todo list backed by SQLite: a settings tab, plus todo tools the avatar can call to list, add, complete, and delete items.
+
+- Repository: [companion-lab/companion-plugin-todos](https://github.com/companion-lab/companion-plugin-todos)
+- Permissions: `storage` `events` `tools`
+- Entry points: frontend + rust backend
+- Releases: [companion-lab/companion-plugin-todos/releases](https://github.com/companion-lab/companion-plugin-todos/releases) — installable zips `todos-<version>[-<platform>].zip`
