@@ -10,10 +10,10 @@ Registered plugins are listed on the [Companion plugins page](https://companion-
 
 | Plugin | Version | Permissions | Kind | Repository |
 | ------ | ------- | ----------- | ---- | ---------- |
-| [Chat](https://github.com/companion-lab/companion-plugin-chat) | v0.7.4 | `storage` `events` `tools` `secrets` | frontend only | companion-lab/companion-plugin-chat |
+| [Chat](https://github.com/companion-lab/companion-plugin-chat) | v0.7.5 | `storage` `events` `tools` `secrets` | frontend only | companion-lab/companion-plugin-chat |
 | [VRM Avatar](https://github.com/companion-lab/companion-plugin-vrm) | v0.7.4 | `storage` `events` | frontend + rust backend | companion-lab/companion-plugin-vrm |
 | [Live2D Avatar](https://github.com/companion-lab/companion-plugin-l2d) | v0.7.4 | `storage` `events` `tools` | frontend + rust backend | companion-lab/companion-plugin-l2d |
-| [Speech Recognition](https://github.com/companion-lab/companion-plugin-stt) | v0.7.4 | `events` `secrets` `microphone` | frontend + rust backend | companion-lab/companion-plugin-stt |
+| [Speech Recognition](https://github.com/companion-lab/companion-plugin-stt) | v0.7.5 | `events` `secrets` `microphone` | frontend + rust backend | companion-lab/companion-plugin-stt |
 | [Speech Synthesis](https://github.com/companion-lab/companion-plugin-tts) | v0.7.4 | `events` `secrets` | frontend + rust backend | companion-lab/companion-plugin-tts |
 | [Alarms](https://github.com/companion-lab/companion-plugin-alarms) | v0.7.4 | `storage` `events` `tools` | frontend + rust backend | companion-lab/companion-plugin-alarms |
 | [Calendar](https://github.com/companion-lab/companion-plugin-calendar) | v0.7.4 | `storage` `events` `tools` | frontend + rust backend | companion-lab/companion-plugin-calendar |
@@ -22,7 +22,7 @@ Registered plugins are listed on the [Companion plugins page](https://companion-
 
 ## Details
 
-### Chat — `chat` v0.7.4
+### Chat — `chat` v0.7.5
 
 The avatar's AI conversation: provider chat with tool loop, streaming TTS/STT speech, wake word, clarifying questions, and the Persona/Connection settings sections.
 
@@ -49,7 +49,7 @@ Live2D avatar for the desktop overlay: renders the bundled Cubism model and answ
 - Entry points: frontend + rust backend
 - Releases: [companion-lab/companion-plugin-l2d/releases](https://github.com/companion-lab/companion-plugin-l2d/releases) — installable zips `companion-plugin-l2d-<version>[-<platform>].zip`
 
-### Speech Recognition — `stt` v0.7.4
+### Speech Recognition — `stt` v0.7.5
 
 On-device STT (Moonshine) + cloud transcription, with a Speech Recognition settings tab and the cloud STT endpoint card.
 
