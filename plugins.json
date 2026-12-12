@@ -134,6 +134,23 @@
       ],
       "frontend": true,
       "backend": true
+    },
+    {
+      "id": "desktop-control",
+      "repo": "companion-lab/companion-plugin-desktop-control",
+      "name": "Desktop Control",
+      "description": "Cross-platform computer use: mouse, keyboard, screenshots, window focus, accessibility tree, OCR text finding, clipboard and waits, with approval prompts, blocked apps, rate limits and an audit log.",
+      "icon": "fa-computer-mouse",
+      "color": "indigo",
+      "permissions": [
+        "storage",
+        "events",
+        "tools",
+        "capabilities",
+        "screen"
+      ],
+      "frontend": true,
+      "backend": true
     }
   ]
 }
