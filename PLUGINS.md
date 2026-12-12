@@ -2,7 +2,7 @@
 
 # Companion plugin registry
 
-9 plugins · source of truth: [`plugins.json`](plugins.json) (schema: [`schema.json`](schema.json)) · versions resolve automatically from each repo's GitHub releases · to add yours, see [CONTRIBUTING.md](CONTRIBUTING.md).
+10 plugins · source of truth: [`plugins.json`](plugins.json) (schema: [`schema.json`](schema.json)) · versions resolve automatically from each repo's GitHub releases · to add yours, see [CONTRIBUTING.md](CONTRIBUTING.md).
 
 Registered plugins are listed on the [Companion plugins page](https://companion-lab.github.io/plugins) automatically after a PR merges to `main`.
 
@@ -19,6 +19,7 @@ Registered plugins are listed on the [Companion plugins page](https://companion-
 | [Calendar](https://github.com/companion-lab/companion-plugin-calendar) | v0.7.4 | `storage` `events` `tools` | frontend + rust backend | companion-lab/companion-plugin-calendar |
 | [MCP Tools](https://github.com/companion-lab/companion-plugin-mcp) | v0.7.4 | `storage` `events` `tools` | frontend + rust backend | companion-lab/companion-plugin-mcp |
 | [Todos](https://github.com/companion-lab/companion-plugin-todos) | v0.1.1 | `storage` `events` `tools` | frontend + rust backend | companion-lab/companion-plugin-todos |
+| [Desktop Control](https://github.com/companion-lab/companion-plugin-desktop-control) | v0.1.0 | `storage` `events` `tools` `capabilities` `screen` | frontend + rust backend | companion-lab/companion-plugin-desktop-control |
 
 ## Details
 
@@ -102,3 +103,12 @@ A shared todo list backed by SQLite: a settings tab, plus todo tools the avatar 
 - Permissions: `storage` `events` `tools`
 - Entry points: frontend + rust backend
 - Releases: [companion-lab/companion-plugin-todos/releases](https://github.com/companion-lab/companion-plugin-todos/releases) — installable zips `todos-<version>[-<platform>].zip`
+
+### Desktop Control — `desktop-control` v0.1.0
+
+Cross-platform computer use: mouse, keyboard, screenshots, window focus, accessibility tree, OCR text finding, clipboard and waits, with approval prompts, blocked apps, rate limits and an audit log.
+
+- Repository: [companion-lab/companion-plugin-desktop-control](https://github.com/companion-lab/companion-plugin-desktop-control)
+- Permissions: `storage` `events` `tools` `capabilities` `screen`
+- Entry points: frontend + rust backend
+- Releases: [companion-lab/companion-plugin-desktop-control/releases](https://github.com/companion-lab/companion-plugin-desktop-control/releases) — installable zips `desktop-control-<version>[-<platform>].zip`
