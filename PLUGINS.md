@@ -17,7 +17,7 @@ Registered plugins are listed on the [Companion plugins page](https://companion-
 | [Speech Synthesis](https://github.com/companion-lab/companion-plugin-tts) | v0.8.0 | `events` `secrets` | frontend + rust backend | companion-lab/companion-plugin-tts |
 | [Alarms](https://github.com/companion-lab/companion-plugin-alarms) | v0.8.0 | `storage` `events` `tools` | frontend + rust backend | companion-lab/companion-plugin-alarms |
 | [Calendar](https://github.com/companion-lab/companion-plugin-calendar) | v0.8.0 | `storage` `events` `tools` | frontend + rust backend | companion-lab/companion-plugin-calendar |
-| [MCP Tools](https://github.com/companion-lab/companion-plugin-mcp) | v0.8.0 | `storage` `events` `tools` | frontend + rust backend | companion-lab/companion-plugin-mcp |
+| [MCP Tools](https://github.com/companion-lab/companion-plugin-mcp) | v0.8.1 | `storage` `events` `tools` | frontend + rust backend | companion-lab/companion-plugin-mcp |
 | [Todos](https://github.com/companion-lab/companion-plugin-todos) | v0.2.0 | `storage` `events` `tools` | frontend + rust backend | companion-lab/companion-plugin-todos |
 | [Desktop Control](https://github.com/companion-lab/companion-plugin-desktop-control) | v0.1.0 | `storage` `events` `tools` `capabilities` `screen` | frontend + rust backend | companion-lab/companion-plugin-desktop-control |
 
@@ -86,7 +86,7 @@ Dated events, birthdays, and appointments: a settings tab, reminder banners, and
 - Entry points: frontend + rust backend
 - Releases: [companion-lab/companion-plugin-calendar/releases](https://github.com/companion-lab/companion-plugin-calendar/releases) — installable zips `calendar-<version>[-<platform>].zip`
 
-### MCP Tools — `mcp` v0.8.0
+### MCP Tools — `mcp` v0.8.1
 
 Model Context Protocol client: connect MCP servers and expose their tools to the avatar.
 

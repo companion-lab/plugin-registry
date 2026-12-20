@@ -7,7 +7,7 @@
   "companion-lab/companion-plugin-tts": "0.8.0",
   "companion-lab/companion-plugin-alarms": "0.8.0",
   "companion-lab/companion-plugin-calendar": "0.8.0",
-  "companion-lab/companion-plugin-mcp": "0.8.0",
+  "companion-lab/companion-plugin-mcp": "0.8.1",
   "companion-lab/companion-plugin-todos": "0.2.0",
   "companion-lab/companion-plugin-desktop-control": "0.1.0"
 }
