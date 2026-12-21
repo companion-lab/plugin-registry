@@ -151,6 +151,25 @@
       ],
       "frontend": true,
       "backend": true
+    },
+    {
+      "id": "vision",
+      "repo": "companion-lab/companion-plugin-vision",
+      "name": "Vision",
+      "description": "Screen, camera and ambient audio capture for the companion: live streams in a Vision settings tab plus capture_screen / capture_camera / listen tools the avatar can call.",
+      "icon": "fa-eye",
+      "color": "purple",
+      "permissions": [
+        "storage",
+        "events",
+        "tools",
+        "capabilities",
+        "screen",
+        "camera",
+        "microphone"
+      ],
+      "frontend": true,
+      "backend": true
     }
   ]
 }

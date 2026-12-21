@@ -2,7 +2,7 @@
 
 # Companion plugin registry
 
-9 plugins · source of truth: [`plugins.json`](plugins.json) (schema: [`schema.json`](schema.json)) · versions resolve automatically from each repo's GitHub releases · to add yours, see [CONTRIBUTING.md](CONTRIBUTING.md).
+11 plugins · source of truth: [`plugins.json`](plugins.json) (schema: [`schema.json`](schema.json)) · versions resolve automatically from each repo's GitHub releases · to add yours, see [CONTRIBUTING.md](CONTRIBUTING.md).
 
 Registered plugins are listed on the [Companion plugins page](https://companion-lab.github.io/plugins) automatically after a PR merges to `main`.
 
@@ -10,19 +10,21 @@ Registered plugins are listed on the [Companion plugins page](https://companion-
 
 | Plugin | Version | Permissions | Kind | Repository |
 | ------ | ------- | ----------- | ---- | ---------- |
-| [Chat](https://github.com/companion-lab/companion-plugin-chat) | v0.7.5 | `storage` `events` `tools` `secrets` | frontend only | companion-lab/companion-plugin-chat |
-| [VRM Avatar](https://github.com/companion-lab/companion-plugin-vrm) | v0.7.4 | `storage` `events` | frontend + rust backend | companion-lab/companion-plugin-vrm |
-| [Live2D Avatar](https://github.com/companion-lab/companion-plugin-l2d) | v0.7.4 | `storage` `events` `tools` | frontend + rust backend | companion-lab/companion-plugin-l2d |
-| [Speech Recognition](https://github.com/companion-lab/companion-plugin-stt) | v0.7.5 | `events` `secrets` `microphone` | frontend + rust backend | companion-lab/companion-plugin-stt |
-| [Speech Synthesis](https://github.com/companion-lab/companion-plugin-tts) | v0.7.4 | `events` `secrets` | frontend + rust backend | companion-lab/companion-plugin-tts |
-| [Alarms](https://github.com/companion-lab/companion-plugin-alarms) | v0.7.4 | `storage` `events` `tools` | frontend + rust backend | companion-lab/companion-plugin-alarms |
-| [Calendar](https://github.com/companion-lab/companion-plugin-calendar) | v0.7.4 | `storage` `events` `tools` | frontend + rust backend | companion-lab/companion-plugin-calendar |
-| [MCP Tools](https://github.com/companion-lab/companion-plugin-mcp) | v0.7.4 | `storage` `events` `tools` | frontend + rust backend | companion-lab/companion-plugin-mcp |
-| [Todos](https://github.com/companion-lab/companion-plugin-todos) | v0.1.1 | `storage` `events` `tools` | frontend + rust backend | companion-lab/companion-plugin-todos |
+| [Chat](https://github.com/companion-lab/companion-plugin-chat) | v0.8.0 | `storage` `events` `tools` `secrets` | frontend only | companion-lab/companion-plugin-chat |
+| [VRM Avatar](https://github.com/companion-lab/companion-plugin-vrm) | v0.8.0 | `storage` `events` | frontend + rust backend | companion-lab/companion-plugin-vrm |
+| [Live2D Avatar](https://github.com/companion-lab/companion-plugin-l2d) | v0.8.0 | `storage` `events` `tools` | frontend + rust backend | companion-lab/companion-plugin-l2d |
+| [Speech Recognition](https://github.com/companion-lab/companion-plugin-stt) | v0.8.0 | `events` `secrets` `microphone` | frontend + rust backend | companion-lab/companion-plugin-stt |
+| [Speech Synthesis](https://github.com/companion-lab/companion-plugin-tts) | v0.8.0 | `events` `secrets` | frontend + rust backend | companion-lab/companion-plugin-tts |
+| [Alarms](https://github.com/companion-lab/companion-plugin-alarms) | v0.8.0 | `storage` `events` `tools` | frontend + rust backend | companion-lab/companion-plugin-alarms |
+| [Calendar](https://github.com/companion-lab/companion-plugin-calendar) | v0.8.0 | `storage` `events` `tools` | frontend + rust backend | companion-lab/companion-plugin-calendar |
+| [MCP Tools](https://github.com/companion-lab/companion-plugin-mcp) | v0.8.1 | `storage` `events` `tools` | frontend + rust backend | companion-lab/companion-plugin-mcp |
+| [Todos](https://github.com/companion-lab/companion-plugin-todos) | v0.2.0 | `storage` `events` `tools` | frontend + rust backend | companion-lab/companion-plugin-todos |
+| [Desktop Control](https://github.com/companion-lab/companion-plugin-desktop-control) | v0.1.0 | `storage` `events` `tools` `capabilities` `screen` | frontend + rust backend | companion-lab/companion-plugin-desktop-control |
+| [Vision](https://github.com/companion-lab/companion-plugin-vision) | v0.8.0 | `storage` `events` `tools` `capabilities` `screen` `camera` `microphone` | frontend + rust backend | companion-lab/companion-plugin-vision |
 
 ## Details
 
-### Chat — `chat` v0.7.5
+### Chat — `chat` v0.8.0
 
 The avatar's AI conversation: provider chat with tool loop, streaming TTS/STT speech, wake word, clarifying questions, and the Persona/Connection settings sections.
 
@@ -31,7 +33,7 @@ The avatar's AI conversation: provider chat with tool loop, streaming TTS/STT sp
 - Entry points: frontend only
 - Releases: [companion-lab/companion-plugin-chat/releases](https://github.com/companion-lab/companion-plugin-chat/releases) — installable zips `chat-<version>[-<platform>].zip`
 
-### VRM Avatar — `vrm` v0.7.4
+### VRM Avatar — `vrm` v0.8.0
 
 VRM avatar models (with the built-in demo asset), motion and emotion clips, and graphics settings.
 
@@ -40,7 +42,7 @@ VRM avatar models (with the built-in demo asset), motion and emotion clips, and 
 - Entry points: frontend + rust backend
 - Releases: [companion-lab/companion-plugin-vrm/releases](https://github.com/companion-lab/companion-plugin-vrm/releases) — installable zips `vrm-<version>[-<platform>].zip`
 
-### Live2D Avatar — `companion-plugin-l2d` v0.7.4
+### Live2D Avatar — `companion-plugin-l2d` v0.8.0
 
 Live2D avatar for the desktop overlay: renders the bundled Cubism model and answers the avatar bus (chat emotions, TTS lip sync, click-through).
 
@@ -49,7 +51,7 @@ Live2D avatar for the desktop overlay: renders the bundled Cubism model and answ
 - Entry points: frontend + rust backend
 - Releases: [companion-lab/companion-plugin-l2d/releases](https://github.com/companion-lab/companion-plugin-l2d/releases) — installable zips `companion-plugin-l2d-<version>[-<platform>].zip`
 
-### Speech Recognition — `stt` v0.7.5
+### Speech Recognition — `stt` v0.8.0
 
 On-device STT (Moonshine) + cloud transcription, with a Speech Recognition settings tab and the cloud STT endpoint card.
 
@@ -58,7 +60,7 @@ On-device STT (Moonshine) + cloud transcription, with a Speech Recognition setti
 - Entry points: frontend + rust backend
 - Releases: [companion-lab/companion-plugin-stt/releases](https://github.com/companion-lab/companion-plugin-stt/releases) — installable zips `stt-<version>[-<platform>].zip`
 
-### Speech Synthesis — `tts` v0.7.4
+### Speech Synthesis — `tts` v0.8.0
 
 On-device TTS (Supertonic) + cloud synthesis, with a Speech Synthesis settings tab and the cloud TTS endpoint card.
 
@@ -67,7 +69,7 @@ On-device TTS (Supertonic) + cloud synthesis, with a Speech Synthesis settings t
 - Entry points: frontend + rust backend
 - Releases: [companion-lab/companion-plugin-tts/releases](https://github.com/companion-lab/companion-plugin-tts/releases) — installable zips `tts-<version>[-<platform>].zip`
 
-### Alarms — `alarms` v0.7.4
+### Alarms — `alarms` v0.8.0
 
 Timed alarms and reminders: a settings tab, the ringing banner, and alarm tools the avatar can call.
 
@@ -76,7 +78,7 @@ Timed alarms and reminders: a settings tab, the ringing banner, and alarm tools 
 - Entry points: frontend + rust backend
 - Releases: [companion-lab/companion-plugin-alarms/releases](https://github.com/companion-lab/companion-plugin-alarms/releases) — installable zips `alarms-<version>[-<platform>].zip`
 
-### Calendar — `calendar` v0.7.4
+### Calendar — `calendar` v0.8.0
 
 Dated events, birthdays, and appointments: a settings tab, reminder banners, and calendar tools the avatar can call.
 
@@ -85,7 +87,7 @@ Dated events, birthdays, and appointments: a settings tab, reminder banners, and
 - Entry points: frontend + rust backend
 - Releases: [companion-lab/companion-plugin-calendar/releases](https://github.com/companion-lab/companion-plugin-calendar/releases) — installable zips `calendar-<version>[-<platform>].zip`
 
-### MCP Tools — `mcp` v0.7.4
+### MCP Tools — `mcp` v0.8.1
 
 Model Context Protocol client: connect MCP servers and expose their tools to the avatar.
 
@@ -94,7 +96,7 @@ Model Context Protocol client: connect MCP servers and expose their tools to the
 - Entry points: frontend + rust backend
 - Releases: [companion-lab/companion-plugin-mcp/releases](https://github.com/companion-lab/companion-plugin-mcp/releases) — installable zips `mcp-<version>[-<platform>].zip`
 
-### Todos — `todos` v0.1.1
+### Todos — `todos` v0.2.0
 
 A shared todo list backed by SQLite: a settings tab, plus todo tools the avatar can call to list, add, complete, and delete items.
 
@@ -102,3 +104,21 @@ A shared todo list backed by SQLite: a settings tab, plus todo tools the avatar 
 - Permissions: `storage` `events` `tools`
 - Entry points: frontend + rust backend
 - Releases: [companion-lab/companion-plugin-todos/releases](https://github.com/companion-lab/companion-plugin-todos/releases) — installable zips `todos-<version>[-<platform>].zip`
+
+### Desktop Control — `desktop-control` v0.1.0
+
+Cross-platform computer use: mouse, keyboard, screenshots, window focus, accessibility tree, OCR text finding, clipboard and waits, with approval prompts, blocked apps, rate limits and an audit log.
+
+- Repository: [companion-lab/companion-plugin-desktop-control](https://github.com/companion-lab/companion-plugin-desktop-control)
+- Permissions: `storage` `events` `tools` `capabilities` `screen`
+- Entry points: frontend + rust backend
+- Releases: [companion-lab/companion-plugin-desktop-control/releases](https://github.com/companion-lab/companion-plugin-desktop-control/releases) — installable zips `desktop-control-<version>[-<platform>].zip`
+
+### Vision — `vision` v0.8.0
+
+Screen, camera and ambient audio capture for the companion: live streams in a Vision settings tab plus capture_screen / capture_camera / listen tools the avatar can call.
+
+- Repository: [companion-lab/companion-plugin-vision](https://github.com/companion-lab/companion-plugin-vision)
+- Permissions: `storage` `events` `tools` `capabilities` `screen` `camera` `microphone`
+- Entry points: frontend + rust backend
+- Releases: [companion-lab/companion-plugin-vision/releases](https://github.com/companion-lab/companion-plugin-vision/releases) — installable zips `vision-<version>[-<platform>].zip`
